@@ -12,4 +12,4 @@ Copy/paste song allows you to move songs between 2 different .emx file. 1st, loa
 Swap button allows to swap songs in the stack: select the 1st song, click swap button, then click 2nd song
 
 In the pattern page,
-Swap button allows to swap patterns in the stack: select the 1st pattern, click swap button, then click 2nd pattern
+Swap button allows to swap patterns in the stack: select the 1st pattern, click swap button, then click 2nd pattern. If you swap patterns, songs using the patterns automatically updates to keep referencing to the right pattern.
