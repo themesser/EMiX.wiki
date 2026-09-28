@@ -9,6 +9,8 @@ It provides two main editors:
 
 EMiX reborn can also communicate directly with an EMX-1 over MIDI/SysEx and import MIDI files.
 
+WHEN USING OVER SYSEX, THIS SOFTWARE NEVER WRITE IN THE MEMORY OF THE EMX. YOU HAVE TO DO IT MANUALLY.
+
 Repository:
 
 https://github.com/themesser/EMiX
